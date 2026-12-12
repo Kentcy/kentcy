@@ -15,7 +15,7 @@ I enjoy crafting clean, responsive web interfaces and designing user flows in Fi
 - **Front-End & UI/UX:** HTML, CSS, JavaScript, Materialize, Figma
 - **Learning & Tools:** Python, Django, Git, VS Code
 
-My practice projects and exercises are in [`company_profile-front-end`](https://github.com/Kentcy/company_profile-front-end) and [`kalkulator_javascript`](https://github.com/Kentcy/kalkulator_javascript).
+My practice projects and exercises are in [`company_profile-front-end`](https://kentcy.github.io/company_profile-front-end/) and [`kalkulator_javascript`](https://github.com/Kentcy/kalkulator_javascript).
 
 ### Say hi
 

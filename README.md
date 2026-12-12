@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hey there
 
-<!--
-**Kentcy/kentcy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Farhan, an Information Systems student, junior front-end developer, and UI/UX designer based in Bogor, Indonesia.
 
-Here are some ideas to get you started:
+I enjoy crafting clean, responsive web interfaces and designing user flows in Figma, while actively expanding into full-stack web development with Python and Django. Beyond coding, I'm active in student governance and community volunteering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Right now
+
+- Building responsive front-end interfaces and UI/UX prototypes in Figma
+- Learning Python and Django to develop complete end-to-end web applications
+- Serving in student leadership (BEM) and community volunteering initiatives (TurunTangan)
+
+### Tech
+
+- **Front-End & UI/UX:** HTML, CSS, JavaScript, Materialize, Figma
+- **Learning & Tools:** Python, Django, Git, VS Code
+
+My practice projects and exercises are in [`company_profile-front-end`](https://github.com/Kentcy/company_profile-front-end) and [`kalkulator_javascript`](https://github.com/Kentcy/kalkulator_javascript).
+
+### Say hi
+
+[LinkedIn](https://www.linkedin.com/in/muhamad-farhan-kentcy) · [DEV.to](https://dev.to/farhanfrisia) · [GitHub](https://github.com/Kentcy)

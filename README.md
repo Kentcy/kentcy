@@ -15,7 +15,7 @@ I enjoy crafting clean, responsive web interfaces and designing user flows in Fi
 - **Front-End & UI/UX:** HTML, CSS, JavaScript, Materialize, Figma
 - **Learning & Tools:** Python, Django, Git, VS Code
 
-My practice projects and exercises are in https://farhanfrisiaporto.pages.dev/
+My practice projects and exercises are in https://farhanworks.pages.dev/
 
 ### Say hi
 

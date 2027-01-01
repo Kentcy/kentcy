@@ -1,4 +1,4 @@
-## Hey there
+# Hey there
 
 I'm Farhan, an Information Systems student, junior front-end developer, and UI/UX designer based in Bogor, Indonesia.
 

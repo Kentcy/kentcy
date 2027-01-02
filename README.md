@@ -1,6 +1,6 @@
 ## Hey there
 
-I'm Farhan, an Information Systems student, junior front-end developer, and UI/UX designer based in Bogor, Indonesia.
+I'm Farhan, an Information Systems student, junior front-end developer, and UI/UX designer based in Bogor, Indonesia. hi
 
 I enjoy crafting clean, responsive web interfaces and designing user flows in Figma, while actively expanding into full-stack web development with Python and Django. Beyond coding, I'm active in student governance and community volunteering.
 
